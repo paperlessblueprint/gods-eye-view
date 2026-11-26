@@ -20,8 +20,9 @@ output/
 qa-artifacts/
 # Playwright MCP session logs: browser consoles can carry tokens in URLs.
 .playwright-mcp/
-# Local Claude Code settings and preview configs.
-.claude/
+# Claude Code: .claude/ is committed (skills/design-system travels with the repo); only worktrees and local settings are ignored.
+/.claude/worktrees/
+/.claude/settings.local.json
 .DS_Store
 .gstack/
 3d-models/
